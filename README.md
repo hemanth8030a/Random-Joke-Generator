@@ -1,7 +1,9 @@
-🃏 Random Joke Generator
+🃏** Random Joke Generator**
+
 A sleek, responsive web application that fetches random jokes and puns using the JokeAPI. This project focuses on clean UI/UX, asynchronous data fetching, and interactive user feedback.
 
-🚀 Features
+🚀** Features**
+
 Real-time Fetching: Retrieves fresh jokes dynamically using the fetch API.
 
 Asynchronous Handling: Implements async/await for seamless data retrieval and error handling.
@@ -12,7 +14,8 @@ Clipboard Integration: Users can instantly copy their favorite jokes to their cl
 
 Responsive Design: Styled with modern CSS gradients and Flexbox to ensure it looks great on any device.
 
-🛠️ Tech Stack
+🛠️** Tech Stack**
+
 HTML5: Semantic structure.
 
 CSS3: Custom animations (@keyframes), transitions, and linear gradients.
@@ -21,7 +24,8 @@ JavaScript (ES6+): DOM manipulation and Asynchronous API calls.
 
 API: JokeAPI (Miscellaneous & Pun categories).
 
-📂 Project Structure
+📂** Project Structure**
+
 Plaintext
 .
 ├── index.html   # Contains Structure, Styles, and Logic
@@ -35,7 +39,8 @@ Data Retrieval: The script calls the JokeAPI endpoint. If successful, it updates
 
 Copy Logic: The navigator.clipboard API is used to grab the text, followed by a timed toast animation to confirm the action.
 
-📈 Future Enhancements (The AI Roadmap)
+📈 **Future Enhancements (The AI Roadmap)**
+
 As I progress in my AI/ML studies, I plan to evolve this project by:
 
 Integrating a Sentiment Analysis model to filter jokes based on "mood."
